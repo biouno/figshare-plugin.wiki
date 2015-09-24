@@ -6,4 +6,4 @@ In order to install the plug-in, you will need to add [UpdateSites Manager Plug-
 
 ## Configuration
 
-[Docs in our website](http://biouno.org/tutorials/using-the-figshare-plugin.html)
+You can follow the [tutorial in our website](http://biouno.org/tutorials/using-the-figshare-plugin.html)
